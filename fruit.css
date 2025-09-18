@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 30px;
+  border-bottom: 3px solid #eee;
+}
+
+.logo img {
+  width: 120px;
+  margin-left: 40px;
+}
+
+/* Nav links */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 720;
+  margin-left: 20px;
+  transition: color 0.2s;
+}
+
+.nav-links ul li a:hover {
+  color: #0077b6;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.25px;
+  margin-right: 400px;
+}
+.social-icons img {
+  width: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: #777;
+  margin-left: 130px;
+  margin-top: 20px;
+}
+
+/* Main Content */
+main {
+  width: 70%;
+  margin: 0 auto;
+  padding: 20px 0;
+  position: relative;
+  margin-left: 125px;
+}
+
+main h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #002050;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 1000px;
+}
+
+.action-icons {
+  display: flex;
+  align-items: center;
+  border: 2px solid #87cefa;
+  padding: 6px 10px;
+  border-radius: 10px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.action-icons img {
+  width: 23px;
+  height: 23px;
+}
+
+.divider {
+  width: 1px;
+  height: 18px;
+  background: #ccc;
+}
+
+/* Sections */
+section {
+  margin-bottom: 30px;
+}
+
+section h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+section p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* Image */
+.image-container {
+  text-align: center;
+  margin: -25px 0;
+  margin-bottom: 20px;
+  margin-left: -150px;
+}
+
+.image-container img {
+  max-width: 50%;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 10px;
+}

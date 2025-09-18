@@ -1,0 +1,168 @@
+/* GENERAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+  padding: 0 40px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 30px;
+  border-bottom: 3px solid #eee;
+}
+
+.logo img {
+  width: 120px;
+  margin-left: 4px;
+}
+
+/* Nav links */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 720;
+  margin-left: 20px;
+  transition: color 0.2s;
+}
+
+.nav-links ul li a:hover {
+  color: #0077b6;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.25px;
+  margin-right: 400px;
+}
+.social-icons img {
+  width: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+  margin: 20px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* MAIN TITLE */
+.main-title {
+  text-align: left;
+  margin-bottom: 30px;
+}
+.main-title h1 {
+  color: #003366;
+}
+.main-title p {
+  color: #555;
+  font-size: 18px;
+}
+
+/* CATEGORY SECTION */
+.category {
+  margin-bottom: 50px;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.category-header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.category-header button {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 5px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 18px;
+  padding: 15px;
+  flex: 1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  height: 370px;
+  position: relative;
+  border-bottom: 6px solid #eee;
+  border-left: 5px solid #eee;
+  border-right: 3px solid #eee;
+}
+
+.card img {
+  width: calc(100% + 30px);
+  margin-left: -15px;
+  margin-right: 13px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  margin-top: -12.3px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.icons {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.icons .icons {
+  width: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icons .icons:hover {
+  transition: scale(1.1);
+}
+
+h2 {
+  display: inline-block;
+  border-bottom: 1.8px solid #999;
+  padding-bottom: 0.25px;
+  width: 500px;
+}
